@@ -1,0 +1,1 @@
+Shopping cart project is to simulate the online ecommerce project using the python programming language
