@@ -1,1 +1,1 @@
-This is for trying different AIML projects
+This is for different AIML projects
